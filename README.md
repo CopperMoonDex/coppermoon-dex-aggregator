@@ -29,6 +29,6 @@
 - **Layer-2:** Base, Arbitrum One, Optimism, Polygon, Linea, zkSync Era, Scroll, Blast, Mantle
 
 ## Legal & Disclaimers
-- [Terms of Use](https://coppermoon.site)
-- [Privacy Policy](https://coppermoon.site)
-- [About CopperMoon](https://coppermoon.site)
+- [Terms of Use](https://coppermoon.site/terms)
+- [Privacy Policy](https://coppermoon.site/privacy)
+- [About CopperMoon](https://coppermoon.site/about)
